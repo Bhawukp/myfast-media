@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Generated with https://github.com/shaka-project/shaka-packager version v3.9.3-0a8ba4f-release-->
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mpeg:dash:schema:mpd:2011 DASH-MPD.xsd" profiles="urn:mpeg:dash:profile:isoff-live:2011" minBufferTime="PT2S" type="static" mediaPresentationDuration="PT262.708344S">
+  <Period id="0">
+    <AdaptationSet id="1" contentType="video" width="1280" height="720" frameRate="12288/512" segmentAlignment="true" par="16:9">
+      <SupplementalProperty schemeIdUri="urn:mpeg:mpegB:cicp:TransferCharacteristics" value="1"/>
+      <Representation id="0" bandwidth="1302824" codecs="avc1.64001f" mimeType="video/mp4" sar="1:1">
+        <SegmentTemplate timescale="12288" initialization="v720/init.mp4" media="v720/$Number$.m4s" startNumber="1">
+          <SegmentTimeline>
+            <S t="0" d="49152" r="64"/>
+            <S t="3194880" d="33280"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+    <AdaptationSet id="0" contentType="audio" startWithSAP="1" segmentAlignment="true">
+      <Representation id="1" bandwidth="99077" codecs="mp4a.40.2" mimeType="audio/mp4" audioSamplingRate="48000">
+        <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+        <SegmentTemplate timescale="48000" initialization="audio/init.mp4" media="audio/$Number$.m4s" startNumber="1">
+          <SegmentTimeline>
+            <S t="0" d="192560"/>
+            <S t="192560" d="191488"/>
+            <S t="384048" d="192512"/>
+            <S t="576560" d="191488"/>
+            <S t="768048" d="192512"/>
+            <S t="960560" d="191488"/>
+            <S t="1152048" d="192512"/>
+            <S t="1344560" d="191488"/>
+            <S t="1536048" d="192512"/>
+            <S t="1728560" d="191488"/>
+            <S t="1920048" d="192512"/>
+            <S t="2112560" d="191488"/>
+            <S t="2304048" d="192512"/>
+            <S t="2496560" d="191488"/>
+            <S t="2688048" d="192512"/>
+            <S t="2880560" d="191488"/>
+            <S t="3072048" d="192512"/>
+            <S t="3264560" d="191488"/>
+            <S t="3456048" d="192512"/>
+            <S t="3648560" d="191488"/>
+            <S t="3840048" d="192512"/>
+            <S t="4032560" d="191488"/>
+            <S t="4224048" d="192512"/>
+            <S t="4416560" d="191488"/>
+            <S t="4608048" d="192512"/>
+            <S t="4800560" d="191488"/>
+            <S t="4992048" d="192512"/>
+            <S t="5184560" d="191488"/>
+            <S t="5376048" d="192512"/>
+            <S t="5568560" d="191488"/>
+            <S t="5760048" d="192512"/>
+            <S t="5952560" d="191488"/>
+            <S t="6144048" d="192512"/>
+            <S t="6336560" d="191488"/>
+            <S t="6528048" d="192512"/>
+            <S t="6720560" d="191488"/>
+            <S t="6912048" d="192512"/>
+            <S t="7104560" d="191488"/>
+            <S t="7296048" d="192512"/>
+            <S t="7488560" d="191488"/>
+            <S t="7680048" d="192512"/>
+            <S t="7872560" d="191488"/>
+            <S t="8064048" d="192512"/>
+            <S t="8256560" d="191488"/>
+            <S t="8448048" d="192512"/>
+            <S t="8640560" d="191488"/>
+            <S t="8832048" d="192512"/>
+            <S t="9024560" d="191488"/>
+            <S t="9216048" d="192512"/>
+            <S t="9408560" d="191488"/>
+            <S t="9600048" d="192512"/>
+            <S t="9792560" d="191488"/>
+            <S t="9984048" d="192512"/>
+            <S t="10176560" d="191488"/>
+            <S t="10368048" d="192512"/>
+            <S t="10560560" d="191488"/>
+            <S t="10752048" d="192512"/>
+            <S t="10944560" d="191488"/>
+            <S t="11136048" d="192512"/>
+            <S t="11328560" d="191488"/>
+            <S t="11520048" d="192512"/>
+            <S t="11712560" d="191488"/>
+            <S t="11904048" d="192512"/>
+            <S t="12096560" d="191488"/>
+            <S t="12288048" d="192512"/>
+            <S t="12480560" d="132096"/>
+          </SegmentTimeline>
+        </SegmentTemplate>
+      </Representation>
+    </AdaptationSet>
+  </Period>
+</MPD>
